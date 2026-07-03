@@ -1,0 +1,4 @@
+This is a confidential file.
+It contains sensitive information that should only be accessed by authorized users.
+BIT4138 Advanced Cryptography
+BSCCS/2024/42696
