@@ -4,7 +4,7 @@
 
 This repository contains the practical work completed for the **BIT4138: Advanced Cryptography** course. The portfolio demonstrates the implementation of classical and modern cryptographic algorithms, cryptanalysis techniques, and secure key exchange protocols using Python. The practical exercises were completed progressively from Week 1 to Week 8, combining theoretical concepts with hands-on programming experience.
 
----
+
 
 ## Course Objectives
 
@@ -17,7 +17,6 @@ The practical activities aimed to:
 - Demonstrate secure key exchange using the Diffie–Hellman protocol.
 - Develop practical programming and problem-solving skills in cryptography.
 
----
 
 ## Weekly Practical Activities
 
@@ -64,7 +63,6 @@ The practical activities aimed to:
 - Shared secret generation
 - Verification of the shared secret
 
----
 
 ## Technologies Used
 
@@ -106,13 +104,11 @@ BIT4138-Advanced-Cryptography/
 - Secure Software Development
 - Git Version Control
 
----
 
 ## Learning Outcomes
 
 By completing these practical activities, I gained practical experience in implementing cryptographic algorithms and analyzing their security. The exercises strengthened my understanding of encryption, decryption, secure key exchange, cryptanalysis, and the importance of cryptography in protecting digital information. They also enhanced my Python programming skills and reinforced the application of cryptographic principles in real-world cybersecurity scenarios.
 
----
 
 ## Author
 
